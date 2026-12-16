@@ -1,4 +1,3 @@
-# a-jamais-nous-deux
 <!DOCTYPE html>
 <html lang="fr">
 <head>
